@@ -1,0 +1,1 @@
+﻿document.querySelectorAll('article').forEach((card)=>{card.addEventListener('click',()=>{card.classList.toggle('active-card');});});
